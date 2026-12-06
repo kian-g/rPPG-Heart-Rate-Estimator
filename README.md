@@ -7,7 +7,7 @@ A real-time, contactless remote photoplethysmography (rPPG) application that est
 Light from an ambient or external source hits skin and blood vessels beneath the surface, and subtle blood-volume pulses modulate reflected light intensity over time. The script captures those subtle color variations from tracked facial regions, isolates the pulse band with POS projection and bandpass filtering, and fuses regions according to spectral SNR.
 
 The below diagram shows what is happening.
-<Image src="https://www.researchgate.net/publication/319288706/figure/fig2/AS:544487346630656@1506827307423/Photoplethysmography-PPG-principle-by-smartphone.png"  caption="rPPG optical and signal pipeline" />
+![](diagram.png)
 
 ---
 
